@@ -1,0 +1,488 @@
+{
+  "en": {
+    "hero": {
+      "titleBefore": "WhatsApp Bulk Messaging, ",
+      "titleAccent": "Done Right",
+      "titleAfter": ".",
+      "lead": "Launch high-deliverability campaigns with Meta WhatsApp Business. Upload contacts, personalize messages, send media at scale, and manage 2-way chats \u2014 all from your own BSP dashboard.",
+      "primaryCta": "Get Started",
+      "secondaryCta": "See Features",
+      "stats": [
+        {
+          "value": "99%+",
+          "label": "Uptime"
+        },
+        {
+          "value": "2-Way",
+          "label": "Chat & Labels"
+        },
+        {
+          "value": "Media",
+          "label": "Images / Video / PDF"
+        }
+      ]
+    },
+    "badges": [
+      "Meta WhatsApp Business Account Ready",
+      "GDPR & KVKK",
+      "Campaign Analytics",
+      "High Throughput"
+    ],
+    "why": {
+      "heading": {
+        "before": "Why teams choose ",
+        "accent": "w-ads",
+        "after": ""
+      },
+      "cards": [
+        {
+          "title": "Official Meta WhatsApp Setup",
+          "body": "Template messages, quality tiers, and compliance built-in."
+        },
+        {
+          "title": "Bulk Campaigns",
+          "body": "Upload CSV, segment audiences, schedule, and throttle safely."
+        },
+        {
+          "title": "2-Way Inbox",
+          "body": "Reply, label, and route conversations across tenants."
+        },
+        {
+          "title": "Analytics",
+          "body": "Sends, deliveries, reads, replies \u2014 clear performance."
+        }
+      ]
+    },
+    "steps": {
+      "heading": {
+        "before": "From upload to ",
+        "accent": "results",
+        "after": " in minutes"
+      },
+      "items": [
+        {
+          "title": "Get Meta Business approval & set up WhatsApp Account",
+          "body": "Verify your business, add a WhatsApp number, and generate your token."
+        },
+        {
+          "title": "Create your w-ads account",
+          "body": "Sign up and log in to your dashboard."
+        },
+        {
+          "title": "Upload contacts",
+          "body": "CSV import with validation and de-duplication."
+        },
+        {
+          "title": "Apply for campaign",
+          "body": "Choose template and content, schedule, and target safely."
+        },
+        {
+          "title": "View campaign reports on dashboard",
+          "body": "Track sends, deliveries, reads, and replies in real time."
+        },
+        {
+          "title": "Engage in two-way conversations",
+          "body": "Reply, label, and manage 2-way chats with ease."
+        }
+      ]
+    },
+    "results": {
+      "title": "Campaign results that move the needle",
+      "lead": "Templates, media, and analytics working together so your team can launch fast and learn faster.",
+      "cards": [
+        {
+          "title": "Deliverability",
+          "body": "Safe throttling, retries, and quality signals."
+        },
+        {
+          "title": "Engagement",
+          "body": "2-way inbox, labels, and routing."
+        },
+        {
+          "title": "Insights",
+          "body": "Sends, reads, replies \u2014 clear dashboards."
+        },
+        {
+          "title": "Scale",
+          "body": "From 10K to millions of messages per month."
+        }
+      ]
+    },
+    "usecases": {
+      "heading": {
+        "before": "Who uses ",
+        "accent": "w-ads",
+        "after": "?"
+      },
+      "items": [
+        {
+          "icon": "\ud83d\uded2",
+          "title": "E-commerce",
+          "bullets": [
+            "Promos & launches",
+            "Abandoned cart",
+            "Delivery updates"
+          ]
+        },
+        {
+          "icon": "\ud83c\udf93",
+          "title": "Education",
+          "bullets": [
+            "Enrollment flows",
+            "Class reminders",
+            "Feedback forms"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfe5",
+          "title": "Healthcare",
+          "bullets": [
+            "Appointments",
+            "Prep instructions",
+            "Follow-ups"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfe0",
+          "title": "Real Estate",
+          "bullets": [
+            "New listings",
+            "Viewing slots",
+            "Lead nurturing"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfdb",
+          "title": "Government",
+          "bullets": [
+            "Public holiday alerts",
+            "Awareness",
+            "Emergency notices"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfea",
+          "title": "Hospitality",
+          "bullets": [
+            "Bookings",
+            "Check-in info",
+            "Upsells"
+          ]
+        }
+      ]
+    },
+    "metrics": {
+      "title": "Results at a glance",
+      "note": "Figures are sample placeholders. We'll hook live analytics after backend integration.",
+      "items": [
+        {
+          "title": "Delivery rate",
+          "body": "Safe throttling, retries, and quality signals."
+        },
+        {
+          "title": "Read rate",
+          "body": "Messages opened and seen by recipients."
+        },
+        {
+          "title": "Reply rate",
+          "body": "Conversations started from campaigns."
+        },
+        {
+          "title": "Median reply time",
+          "body": "How quickly customers respond."
+        }
+      ]
+    },
+    "faq": {
+      "title": "FAQs",
+      "items": [
+        {
+          "q": "What costs are not included?",
+          "a": "Meta's per-message fees and number hosting are separate. This site shows the software features."
+        },
+        {
+          "q": "Do I need approved templates?",
+          "a": "Yes, outside the 24-hour window you must use approved templates (text, image, video, PDF)."
+        },
+        {
+          "q": "Is it GDPR & KVKK compliant?",
+          "a": "We support consent flags, data export/delete on request, and retention windows."
+        }
+      ]
+    },
+    "trust": {
+      "title": "Trusted by growing teams"
+    },
+    "testimonials": {
+      "title": "What customers say",
+      "items": [
+        {
+          "initial": "A",
+          "name": "Ay\u015fe K.",
+          "role": "E-commerce Manager",
+          "quote": "Campaigns were live in a day. Delivery and read rates are the best we've seen."
+        },
+        {
+          "initial": "M",
+          "name": "Murat E.",
+          "role": "Clinic Director",
+          "quote": "Appointment reminders and replies in one inbox. Patients actually answer."
+        },
+        {
+          "initial": "Z",
+          "name": "Zeynep S.",
+          "role": "Marketing Lead",
+          "quote": "Clear analytics. We finally know which templates bring real replies."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to launch your next campaign?",
+      "body": "We'll add sign up/login next. BSP integration will follow.",
+      "button": "Get Started"
+    }
+  },
+  "tr": {
+    "hero": {
+      "titleBefore": "WhatsApp Toplu Mesajla\u015fma, ",
+      "titleAccent": "Do\u011fru Yap\u0131l\u0131r",
+      "titleAfter": ".",
+      "lead": "Meta WhatsApp Business ile y\u00fcksek teslimat oranl\u0131 kampanyalar ba\u015flat\u0131n. Ki\u015fileri y\u00fckleyin, mesajlar\u0131 ki\u015fiselle\u015ftirin, medyay\u0131 toplu g\u00f6nderin ve iki y\u00f6nl\u00fc sohbetleri kendi BSP panelinizden y\u00f6netin.",
+      "primaryCta": "Hemen Ba\u015fla",
+      "secondaryCta": "\u00d6zellikleri G\u00f6r",
+      "stats": [
+        {
+          "value": "%99+",
+          "label": "\u00c7al\u0131\u015fma S\u00fcresi"
+        },
+        {
+          "value": "\u00c7ift Y\u00f6n",
+          "label": "Sohbet & Etiketler"
+        },
+        {
+          "value": "Medya",
+          "label": "G\u00f6rsel / Video / PDF"
+        }
+      ]
+    },
+    "badges": [
+      "Meta WhatsApp Business Hesab\u0131 Haz\u0131r",
+      "GDPR & KVKK",
+      "Kampanya Analiti\u011fi",
+      "Y\u00fcksek G\u00f6nderim"
+    ],
+    "why": {
+      "heading": {
+        "before": "Ekipler neden ",
+        "accent": "w-ads",
+        "after": "'\u0131 se\u00e7iyor"
+      },
+      "cards": [
+        {
+          "title": "Resm\u00ee Meta WhatsApp Kurulumu",
+          "body": "\u015eablon mesajlar, kalite seviyeleri ve uyumluluk haz\u0131r gelir."
+        },
+        {
+          "title": "Toplu Kampanyalar",
+          "body": "CSV y\u00fckleyin, kitleleri segmentleyin, planlay\u0131n ve g\u00fcvenle g\u00f6nderin."
+        },
+        {
+          "title": "\u00c7ift Y\u00f6nl\u00fc Gelen Kutusu",
+          "body": "Yan\u0131t verin, etiketleyin ve konu\u015fmalar\u0131 ekipler aras\u0131nda y\u00f6nlendirin."
+        },
+        {
+          "title": "Analitik",
+          "body": "G\u00f6nderim, teslim, okuma, yan\u0131t \u2014 her \u015fey net panolarda."
+        }
+      ]
+    },
+    "steps": {
+      "heading": {
+        "before": "Dakikalar i\u00e7inde y\u00fckle, \u00f6l\u00e7, ",
+        "accent": "sonu\u00e7 al",
+        "after": ""
+      },
+      "items": [
+        {
+          "title": "Meta Business onay\u0131 al\u0131n ve WhatsApp hesab\u0131n\u0131z\u0131 kurun",
+          "body": "\u0130\u015fletmenizi do\u011frulay\u0131n, WhatsApp numaran\u0131z\u0131 ekleyin ve token olu\u015fturun."
+        },
+        {
+          "title": "w-ads hesab\u0131n\u0131z\u0131 olu\u015fturun",
+          "body": "Kaydolun ve kontrol panelinize giri\u015f yap\u0131n."
+        },
+        {
+          "title": "Ki\u015fileri y\u00fckleyin",
+          "body": "Do\u011frulama ve tekille\u015ftirme ile CSV i\u00e7e aktar\u0131n."
+        },
+        {
+          "title": "Kampanya ba\u015fvurusu yap\u0131n",
+          "body": "\u015eablonu ve i\u00e7eri\u011fi se\u00e7in, zamanlay\u0131n ve g\u00fcvenle hedefleyin."
+        },
+        {
+          "title": "Raporlar\u0131 panelden izleyin",
+          "body": "G\u00f6nderim, teslim, okuma ve yan\u0131tlar\u0131 ger\u00e7ek zamanl\u0131 takip edin."
+        },
+        {
+          "title": "M\u00fc\u015fterilerle \u00e7ift y\u00f6nl\u00fc ileti\u015fim kurun",
+          "body": "Yan\u0131tlay\u0131n, etiketleyin ve konu\u015fmalar\u0131 kolayca y\u00f6netin."
+        }
+      ]
+    },
+    "results": {
+      "title": "Sonu\u00e7 getiren kampanyalar",
+      "lead": "\u015eablonlar, medya ve analitik birlikte \u00e7al\u0131\u015f\u0131r; ekibiniz h\u0131zla ba\u015flar ve daha h\u0131zl\u0131 \u00f6\u011frenir.",
+      "cards": [
+        {
+          "title": "Teslimat",
+          "body": "G\u00fcvenli h\u0131z s\u0131n\u0131rlar\u0131, yeniden denemeler ve kalite sinyalleri."
+        },
+        {
+          "title": "Etkile\u015fim",
+          "body": "\u00c7ift y\u00f6nl\u00fc gelen kutusu, etiketler ve y\u00f6nlendirme."
+        },
+        {
+          "title": "\u0130\u00e7g\u00f6r\u00fcler",
+          "body": "G\u00f6nderim, okuma, yan\u0131t \u2014 net panolar."
+        },
+        {
+          "title": "\u00d6l\u00e7ek",
+          "body": "Ayl\u0131k 10 bin ile milyonlarca mesaj aras\u0131nda esnek."
+        }
+      ]
+    },
+    "usecases": {
+      "heading": {
+        "before": "",
+        "accent": "w-ads",
+        "after": "'\u0131 kimler kullan\u0131yor?"
+      },
+      "items": [
+        {
+          "icon": "\ud83d\uded2",
+          "title": "E-ticaret",
+          "bullets": [
+            "Kampanya ve lansmanlar",
+            "Sepet hat\u0131rlatmalar\u0131",
+            "Teslimat bildirimleri"
+          ]
+        },
+        {
+          "icon": "\ud83c\udf93",
+          "title": "E\u011fitim",
+          "bullets": [
+            "Kay\u0131t s\u00fcre\u00e7leri",
+            "Ders hat\u0131rlatmalar\u0131",
+            "Geri bildirim formlar\u0131"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfe5",
+          "title": "Sa\u011fl\u0131k",
+          "bullets": [
+            "Randevular",
+            "Haz\u0131rl\u0131k talimatlar\u0131",
+            "Kontrol \u00e7a\u011fr\u0131lar\u0131"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfe0",
+          "title": "Gayrimenkul",
+          "bullets": [
+            "Yeni ilanlar",
+            "G\u00f6r\u00fc\u015fme saatleri",
+            "Yat\u0131r\u0131mc\u0131 besleme"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfdb",
+          "title": "Kamu Kurumlar\u0131",
+          "bullets": [
+            "Resm\u00ee tatil duyurular\u0131",
+            "Fark\u0131ndal\u0131k",
+            "Acil durum uyar\u0131lar\u0131"
+          ]
+        },
+        {
+          "icon": "\ud83c\udfea",
+          "title": "Turizm & Otelcilik",
+          "bullets": [
+            "Rezervasyonlar",
+            "Check-in bilgileri",
+            "Ek sat\u0131\u015flar"
+          ]
+        }
+      ]
+    },
+    "metrics": {
+      "title": "Sonu\u00e7lara h\u0131zl\u0131 bak\u0131\u015f",
+      "note": "Rakamlar \u00f6rnek de\u011ferlerdir. Backend tamamland\u0131\u011f\u0131nda canl\u0131 analitik ba\u011flanacak.",
+      "items": [
+        {
+          "title": "Teslimat oran\u0131",
+          "body": "G\u00fcvenli h\u0131z s\u0131n\u0131rlar\u0131, yeniden denemeler ve kalite sinyalleri."
+        },
+        {
+          "title": "Okunma oran\u0131",
+          "body": "Al\u0131c\u0131lar\u0131n a\u00e7\u0131p g\u00f6r\u00fcnt\u00fcledi\u011fi mesajlar."
+        },
+        {
+          "title": "Yan\u0131t oran\u0131",
+          "body": "Kampanyalardan ba\u015flayan konu\u015fmalar."
+        },
+        {
+          "title": "Ortalama yan\u0131t s\u00fcresi",
+          "body": "M\u00fc\u015fterilerin ne kadar h\u0131zl\u0131 d\u00f6n\u00fc\u015f yapt\u0131\u011f\u0131n\u0131 g\u00f6sterir."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Sık Sorulan Sorular",
+      "items": [
+        {
+          "q": "Hangi maliyetler dahil de\u011fil?",
+          "a": "Meta'n\u0131n mesaj ba\u015f\u0131 \u00fccretleri ve numara bar\u0131nd\u0131rma hizmeti ayr\u0131d\u0131r. Bu site yaz\u0131l\u0131m \u00f6zelliklerini g\u00f6sterir."
+        },
+        {
+          "q": "Onayl\u0131 \u015fablonlara ihtiyac\u0131m var m\u0131?",
+          "a": "Evet, 24 saatlik pencerenin d\u0131\u015f\u0131nda onayl\u0131 \u015fablonlar\u0131 (metin, g\u00f6rsel, video, PDF) kullanman\u0131z gerekir."
+        },
+        {
+          "q": "GDPR ve KVKK'ya uygun mu?",
+          "a": "Gerekli izinleri, talep \u00fczerine veri ihrac\u0131/silme ve saklama s\u00fcrelerini destekliyoruz."
+        }
+      ]
+    },
+    "trust": {
+      "title": "B\u00fcy\u00fcyen ekiplerin g\u00fcvendi\u011fi platform"
+    },
+    "testimonials": {
+      "title": "M\u00fc\u015fteriler ne s\u00f6yl\u00fcyor",
+      "items": [
+        {
+          "initial": "A",
+          "name": "Ay\u015fe K.",
+          "role": "E-ticaret M\u00fcd\u00fcr\u00fc",
+          "quote": "Kampanyalar bir g\u00fcnde yay\u0131na girdi. Teslimat ve okuma oranlar\u0131 g\u00f6rd\u00fcklerimizin en iyisi."
+        },
+        {
+          "initial": "M",
+          "name": "Murat E.",
+          "role": "Klinik Direkt\u00f6r\u00fc",
+          "quote": "Randevu hat\u0131rlatmalar\u0131 ve yan\u0131tlar tek gelen kutusunda. Hastalar ger\u00e7ekten geri d\u00f6n\u00fcyor."
+        },
+        {
+          "initial": "Z",
+          "name": "Zeynep S.",
+          "role": "Pazarlama Lideri",
+          "quote": "Net analitikler. Hangi \u015fablonlar\u0131n ger\u00e7ek yan\u0131t getirdi\u011fini art\u0131k biliyoruz."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Bir sonraki kampanyan\u0131z\u0131 ba\u015flatmaya haz\u0131r m\u0131s\u0131n\u0131z?",
+      "body": "Kay\u0131t ve giri\u015f ad\u0131mlar\u0131n\u0131 sizinle birlikte tamamlayal\u0131m. BSP entegrasyonu s\u0131rada.",
+      "button": "Hemen Ba\u015fla"
+    }
+  }
+}

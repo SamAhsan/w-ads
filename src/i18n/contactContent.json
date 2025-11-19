@@ -1,0 +1,216 @@
+{
+  "en": {
+    "hero": {
+      "heading": {
+        "before": "Let's talk ",
+        "accent": "WhatsApp",
+        "after": ""
+      },
+      "lead": "Sales or Support \u2014 choose a lane and tell us how we can help. We reply fast.",
+      "tabs": {
+        "sales": "Sales",
+        "support": "Support"
+      },
+      "quick": {
+        "whatsapp": {
+          "title": "WhatsApp",
+          "desc": "Chat with us instantly"
+        },
+        "email": {
+          "title": "Email",
+          "desc": "info@w-ads.com.tr"
+        },
+        "phone": {
+          "title": "Phone",
+          "desc": "+90 545 524 46 99"
+        }
+      }
+    },
+    "why": {
+      "heading": {
+        "before": "Why contact ",
+        "accent": "w-ads",
+        "after": "?"
+      },
+      "lead": "Get answers fast and plan a Meta-compliant WhatsApp rollout that fits your volumes.",
+      "bullets": [
+        "Quick discovery call \u2014 10\u201315 minutes to map your use-case",
+        "Meta Business approval help \u2014 WABA, numbers, tokens, webhooks",
+        "Campaign strategy \u2014 templates, media, safe throttling",
+        "Custom pricing \u2014 based on volumes & features",
+        "Compliance \u2014 GDPR & KVKK practices explained",
+        "Live demo \u2014 inbox, labels, analytics"
+      ],
+      "badges": [
+        "Official Meta Business Setup",
+        "KVKK & GDPR",
+        "Fast onboarding"
+      ],
+      "imageAlt": "Contact w-ads illustration"
+    },
+    "info": {
+      "cardTitle": {
+        "sales": "Sales desk",
+        "support": "Support desk"
+      },
+      "description": "We're based in \u0130zmir and build Meta-compliant BSP workflows for teams of all sizes.",
+      "location": "\u0130zmir, T\u00fcrkiye",
+      "hours": "Mon\u2013Sat \u00b7 10:00\u201319:00",
+      "compliance": "GDPR & KVKK compliant",
+      "note": "We collect only what is needed to respond. Data minimisation and secure storage by design.",
+      "badges": [
+        "Official Meta Business Setup",
+        "High Throughput",
+        "Analytics"
+      ],
+      "mapTitle": "w-ads location"
+    },
+    "form": {
+      "success": "Thanks! Your message is on the way.",
+      "submitError": "Form error: ",
+      "genericError": "Please try again shortly.",
+      "name": "Full name *",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone / WhatsApp",
+      "interestLabel": "I'm interested in",
+      "interestHint": "Select all that apply",
+      "preferredLabel": "Preferred contact",
+      "message": "Message * (e.g., volumes, templates/media, timeline)",
+      "consent": "I agree to GDPR & KVKK processing for contact purposes.",
+      "submit": "Send message",
+      "chat": "Chat on WhatsApp",
+      "services": {
+        "bulk": "Bulk Campaigns",
+        "meta": "Meta Business Setup",
+        "inbox": "2-Way Inbox",
+        "analytics": "Analytics & Reports",
+        "crm": "Multi-tenant / CRM"
+      },
+      "preferredOptions": {
+        "whatsapp": "WhatsApp",
+        "email": "Email",
+        "phone": "Phone"
+      }
+    },
+    "errors": {
+      "name": "Required",
+      "contact": "Email or phone required",
+      "invalidEmail": "Invalid email",
+      "message": "Please write a short message",
+      "consent": "KVKK/GDPR consent required"
+    },
+    "cta": {
+      "title": "Prefer WhatsApp?",
+      "body": "Tap below to start a chat \u2014 we'll reply from our BSP dashboard.",
+      "button": "Open WhatsApp"
+    }
+  },
+  "tr": {
+    "hero": {
+      "heading": {
+        "before": "",
+        "accent": "WhatsApp \u00fczerine konu\u015fal\u0131m",
+        "after": ""
+      },
+      "lead": "Sat\u0131\u015f veya Destek \u2014 bize nas\u0131l yard\u0131mc\u0131 olabilece\u011fimizi s\u00f6yleyin. H\u0131zl\u0131 d\u00f6n\u00fc\u015f yap\u0131yoruz.",
+      "tabs": {
+        "sales": "Sat\u0131\u015f",
+        "support": "Destek"
+      },
+      "quick": {
+        "whatsapp": {
+          "title": "WhatsApp",
+          "desc": "Hemen sohbet ba\u015flat\u0131n"
+        },
+        "email": {
+          "title": "E-posta",
+          "desc": "info@w-ads.com.tr"
+        },
+        "phone": {
+          "title": "Telefon",
+          "desc": "+90 545 524 46 99"
+        }
+      }
+    },
+    "why": {
+      "heading": {
+        "before": "Neden ",
+        "accent": "w-ads",
+        "after": " ile ileti\u015fime ge\u00e7melisiniz?"
+      },
+      "lead": "Sorular\u0131n\u0131za h\u0131zl\u0131ca yan\u0131t verelim ve hacminize uygun Meta uyumlu WhatsApp plan\u0131n\u0131 haz\u0131rlayal\u0131m.",
+      "bullets": [
+        "K\u0131sa ke\u015fif g\u00f6r\u00fc\u015fmesi \u2014 kullan\u0131m senaryonuzu 10\u201315 dakikada netle\u015ftiririz",
+        "Meta Business onay\u0131 deste\u011fi \u2014 WABA, numaralar, token'lar, webhook'lar",
+        "Kampanya stratejisi \u2014 \u015fablonlar, medya, g\u00fcvenli h\u0131z limiti",
+        "\u00d6zel fiyatland\u0131rma \u2014 hacim ve \u00f6zelliklere g\u00f6re",
+        "Uyumluluk \u2014 GDPR & KVKK uygulamalar\u0131n\u0131 a\u00e7\u0131klar\u0131z",
+        "Canl\u0131 demo \u2014 gelen kutusu, etiketler, analitik"
+      ],
+      "badges": [
+        "Resm\u00ee Meta Business Kurulumu",
+        "KVKK & GDPR",
+        "H\u0131zl\u0131 onboarding"
+      ],
+      "imageAlt": "w-ads ileti\u015fim ill\u00fcstrasyonu"
+    },
+    "info": {
+      "cardTitle": {
+        "sales": "Sat\u0131\u015f masas\u0131",
+        "support": "Destek masas\u0131"
+      },
+      "description": "\u0130zmir'de bulunuyoruz ve her \u00f6l\u00e7ekte ekip i\u00e7in Meta uyumlu BSP s\u00fcre\u00e7leri geli\u015ftiriyoruz.",
+      "location": "\u0130zmir, T\u00fcrkiye",
+      "hours": "Pzt\u2013Cmt \u00b7 10:00\u201319:00",
+      "compliance": "GDPR & KVKK uyumlu",
+      "note": "Yaln\u0131zca yan\u0131t vermek i\u00e7in gerekli verileri topluyoruz. Tasar\u0131m gere\u011fi veri minimizasyonu ve g\u00fcvenli saklama.",
+      "badges": [
+        "Resm\u00ee Meta Business Kurulumu",
+        "Y\u00fcksek G\u00f6nderim",
+        "Analitik"
+      ],
+      "mapTitle": "w-ads konumu"
+    },
+    "form": {
+      "success": "Te\u015fekk\u00fcrler! Mesaj\u0131n\u0131z bize ula\u015ft\u0131.",
+      "submitError": "Form hatas\u0131: ",
+      "genericError": "L\u00fctfen k\u0131sa s\u00fcre sonra tekrar deneyin.",
+      "name": "Ad Soyad *",
+      "company": "\u015eirket",
+      "email": "E-posta",
+      "phone": "Telefon / WhatsApp",
+      "interestLabel": "\u0130lgilendi\u011fim konular",
+      "interestHint": "Uygun olanlar\u0131 se\u00e7in",
+      "preferredLabel": "Tercih etti\u011finiz ileti\u015fim",
+      "message": "Mesaj * (\u00f6rn. hacim, \u015fablon/medya, zaman plan\u0131)",
+      "consent": "\u0130leti\u015fim amac\u0131yla KVKK ve GDPR kapsam\u0131nda verilerimin i\u015flenmesini kabul ediyorum.",
+      "submit": "Mesaj\u0131 g\u00f6nder",
+      "chat": "WhatsApp'ta sohbet et",
+      "services": {
+        "bulk": "Toplu Kampanyalar",
+        "meta": "Meta Business Kurulumu",
+        "inbox": "\u00c7ift Y\u00f6nl\u00fc Gelen Kutusu",
+        "analytics": "Analitik & Raporlama",
+        "crm": "\u00c7ok kirac\u0131l\u0131 / CRM"
+      },
+      "preferredOptions": {
+        "whatsapp": "WhatsApp",
+        "email": "E-posta",
+        "phone": "Telefon"
+      }
+    },
+    "errors": {
+      "name": "Zorunlu",
+      "contact": "E-posta veya telefon gerekli",
+      "invalidEmail": "Ge\u00e7ersiz e-posta",
+      "message": "L\u00fctfen k\u0131sa bir mesaj yaz\u0131n",
+      "consent": "KVKK/GDPR onay\u0131 gerekli"
+    },
+    "cta": {
+      "title": "WhatsApp'\u0131 m\u0131 tercih ediyorsunuz?",
+      "body": "A\u015fa\u011f\u0131dan sohbet ba\u015flat\u0131n \u2014 yan\u0131t\u0131 BSP panelimizden verece\u011fiz.",
+      "button": "WhatsApp'\u0131 a\u00e7"
+    }
+  }
+}

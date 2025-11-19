@@ -1,0 +1,72 @@
+{
+  "en": {
+    "title": "Create account",
+    "lead": "Fill the form and we'll set up your w-ads account and onboarding call.",
+    "success": "Thanks! We'll get back to you shortly.",
+    "submitError": "Form error: ",
+    "genericError": "Please try again soon.",
+    "labels": {
+      "name": "Full name *",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "website": "Website",
+      "country": "Country",
+      "industry": "Industry",
+      "useCase": "Use case",
+      "volume": "Estimated monthly messages",
+      "numbers": "WhatsApp numbers",
+      "preferredLang": "Preferred language",
+      "startDate": "Desired start date",
+      "needMetaSetup": "Need Meta API setup help",
+      "needTemplateHelp": "Need template creation/approval help",
+      "message": "Message *",
+      "hear": "How did you hear about us?",
+      "consent": "I agree to GDPR & KVKK processing for contact purposes.",
+      "send": "Send",
+      "sending": "Sending\u2026"
+    },
+    "errors": {
+      "name": "Required",
+      "contact": "Email or phone required",
+      "invalidEmail": "Invalid email",
+      "message": "Please write a short message",
+      "consent": "Consent required"
+    }
+  },
+  "tr": {
+    "title": "Hesap olu\u015ftur",
+    "lead": "Formu doldurun; w-ads hesab\u0131n\u0131z\u0131 ve onboarding g\u00f6r\u00fc\u015fmenizi birlikte ayarlayal\u0131m.",
+    "success": "Te\u015fekk\u00fcrler! En k\u0131sa s\u00fcrede d\u00f6n\u00fc\u015f yapaca\u011f\u0131z.",
+    "submitError": "Form hatas\u0131: ",
+    "genericError": "L\u00fctfen k\u0131sa s\u00fcre sonra tekrar deneyin.",
+    "labels": {
+      "name": "Ad Soyad *",
+      "company": "\u015eirket",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "website": "Web sitesi",
+      "country": "\u00dclke",
+      "industry": "Sekt\u00f6r",
+      "useCase": "Kullan\u0131m senaryosu",
+      "volume": "Tahmini ayl\u0131k mesaj",
+      "numbers": "WhatsApp numaras\u0131",
+      "preferredLang": "Tercih edilen dil",
+      "startDate": "Ba\u015flamak istedi\u011finiz tarih",
+      "needMetaSetup": "Meta API kurulumu deste\u011fine ihtiyac\u0131m var",
+      "needTemplateHelp": "\u015eablon olu\u015fturma/onay deste\u011fine ihtiyac\u0131m var",
+      "message": "Mesaj *",
+      "hear": "Bizi nereden duydunuz?",
+      "consent": "Verilerimin KVKK ve GDPR kapsam\u0131nda i\u015flenmesini kabul ediyorum.",
+      "send": "G\u00f6nder",
+      "sending": "G\u00f6nderiliyor\u2026"
+    },
+    "errors": {
+      "name": "Zorunlu",
+      "contact": "E-posta veya telefon gerekli",
+      "invalidEmail": "Ge\u00e7ersiz e-posta",
+      "message": "L\u00fctfen k\u0131sa bir mesaj yaz\u0131n",
+      "consent": "Onay gerekli"
+    }
+  }
+}

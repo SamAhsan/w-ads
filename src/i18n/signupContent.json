@@ -1,0 +1,40 @@
+{
+  "en": {
+    "hero": {
+      "titleBefore": "Create your ",
+      "titleAccent": "account",
+      "lead": "Start sending Meta-compliant WhatsApp campaigns."
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "password": "Password (min 6)",
+      "consent": "I agree to the Terms & Privacy (GDPR & KVKK compliant).",
+      "submit": "Create account",
+      "loginCta": "I already have an account"
+    },
+    "errors": {
+      "consent": "Please accept Terms & Privacy.",
+      "generic": "Signup failed"
+    }
+  },
+  "tr": {
+    "hero": {
+      "titleBefore": "Hesab\u0131n\u0131z\u0131 ",
+      "titleAccent": "olu\u015fturun",
+      "lead": "Meta uyumlu WhatsApp kampanyalar\u0131na hemen ba\u015flay\u0131n."
+    },
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "password": "\u015eifre (en az 6 karakter)",
+      "consent": "\u015eartlar ve Gizlilik politikas\u0131n\u0131 (GDPR & KVKK) kabul ediyorum.",
+      "submit": "Hesap olu\u015ftur",
+      "loginCta": "Zaten hesab\u0131m var"
+    },
+    "errors": {
+      "consent": "L\u00fctfen \u015eartlar ve Gizlili\u011fi kabul edin.",
+      "generic": "Kay\u0131t ba\u015far\u0131s\u0131z oldu"
+    }
+  }
+}

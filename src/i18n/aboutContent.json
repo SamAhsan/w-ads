@@ -1,0 +1,164 @@
+{
+  "en": {
+    "hero": {
+      "titleBefore": "About ",
+      "titleAccent": "w-ads",
+      "lead": "WhatsApp bulk messaging, powered by Meta. We help companies launch campaigns at scale, engage customers instantly, and stay compliant.",
+      "imageAlt": "About w-ads"
+    },
+    "pillars": [
+      {
+        "title": "Our Mission",
+        "body": "To make enterprise-grade WhatsApp engagement simple, measurable, and safe for every business \u2014 from upload to analytics.",
+        "bullets": [
+          "Official Meta Business workflows",
+          "Delivery, read & reply insights",
+          "2-way inbox with labels & routing"
+        ]
+      },
+      {
+        "title": "Our Promise",
+        "body": "Reliability first. We design for uptime, throughput, and compliance without sacrificing ease of use or speed to launch.",
+        "bullets": [
+          "High throughput, safe throttling",
+          "Templates & media (images, video, PDFs)",
+          "Audit trail & access controls"
+        ]
+      }
+    ],
+    "values": {
+      "title": "Our Values",
+      "items": [
+        {
+          "title": "Deliverability",
+          "desc": "We obsess over inbox placement, not just sends.",
+          "img": "/values/deliverability.png"
+        },
+        {
+          "title": "Compliance",
+          "desc": "GDPR & KVKK are built into our workflows.",
+          "img": "/values/compliance.png"
+        },
+        {
+          "title": "Clarity",
+          "desc": "Transparent analytics you can act on.",
+          "img": "/values/clarity.png"
+        },
+        {
+          "title": "Support",
+          "desc": "Real humans, helpful docs, clear SLAs.",
+          "img": "/values/support.png"
+        }
+      ]
+    },
+    "journey": {
+      "title": "Our Journey",
+      "items": [
+        {
+          "title": "R&D on WhatsApp Cloud Setup",
+          "body": "Prototyped bulk campaigns with safe throttling & retries."
+        },
+        {
+          "title": "BSP Dashboard Alpha",
+          "body": "CSV import, templates, media, and 2-way threads shipped."
+        },
+        {
+          "title": "Multi-tenant & Analytics",
+          "body": "Labels, filters, delivery/reading charts, role-based access."
+        }
+      ]
+    },
+    "badges": [
+      "Official Meta WhatsApp Business Setup",
+      "GDPR Ready",
+      "KVKK Compliant",
+      "Data Minimisation"
+    ],
+    "cta": {
+      "title": "Want to run Meta-compliant WhatsApp campaigns?",
+      "body": "Pricing & Contact are next on our roadmap. Signup/Login will follow.",
+      "button": "Get Started"
+    }
+  },
+  "tr": {
+    "hero": {
+      "titleBefore": "",
+      "titleAccent": "w-ads Hakk\u0131nda",
+      "lead": "Meta destekli WhatsApp toplu mesajla\u015fma. \u015eirketlerin \u00f6l\u00e7ekli kampanyalar ba\u015flatmas\u0131na, m\u00fc\u015fterilerle an\u0131nda etkile\u015fime ge\u00e7mesine ve uyumlulu\u011fu korumas\u0131na yard\u0131mc\u0131 oluyoruz.",
+      "imageAlt": "w-ads hakk\u0131nda"
+    },
+    "pillars": [
+      {
+        "title": "Misyonumuz",
+        "body": "Kurumsal d\u00fczeyde WhatsApp etkile\u015fimini her i\u015fletme i\u00e7in y\u00fcklemeden analiti\u011fe kadar basit, \u00f6l\u00e7\u00fclebilir ve g\u00fcvenli hale getirmek.",
+        "bullets": [
+          "Resm\u00ee Meta Business i\u015f ak\u0131\u015flar\u0131",
+          "Teslimat, okunma ve yan\u0131t i\u00e7g\u00f6r\u00fcleri",
+          "Etiket ve y\u00f6nlendirmeli \u00e7ift y\u00f6nl\u00fc gelen kutusu"
+        ]
+      },
+      {
+        "title": "S\u00f6z\u00fcm\u00fcz",
+        "body": "\u00d6nceli\u011fimiz g\u00fcvenilirlik. Kullan\u0131m kolayl\u0131\u011f\u0131ndan ya da h\u0131zl\u0131 devreye almadan \u00f6d\u00fcn vermeden \u00e7al\u0131\u015fma s\u00fcresi, kapasite ve uyumluluk i\u00e7in tasarl\u0131yoruz.",
+        "bullets": [
+          "Y\u00fcksek g\u00f6nderim kapasitesi, g\u00fcvenli h\u0131z s\u0131n\u0131rlama",
+          "\u015eablon ve medya (g\u00f6rsel, video, PDF)",
+          "\u0130z kayd\u0131 ve eri\u015fim kontrolleri"
+        ]
+      }
+    ],
+    "values": {
+      "title": "De\u011ferlerimiz",
+      "items": [
+        {
+          "title": "Teslimat",
+          "desc": "Yaln\u0131zca g\u00f6nderime de\u011fil, gelen kutusuna d\u00fc\u015fmeye odaklan\u0131r\u0131z.",
+          "img": "/values/deliverability.png"
+        },
+        {
+          "title": "Uyumluluk",
+          "desc": "GDPR & KVKK s\u00fcre\u00e7lerimizin i\u00e7inde yer al\u0131r.",
+          "img": "/values/compliance.png"
+        },
+        {
+          "title": "\u015eeffafl\u0131k",
+          "desc": "Harekete ge\u00e7irilebilir, anla\u015f\u0131l\u0131r analizler sunar\u0131z.",
+          "img": "/values/clarity.png"
+        },
+        {
+          "title": "Destek",
+          "desc": "Ger\u00e7ek insanlar, faydal\u0131 dok\u00fcmanlar, net SLA'lar.",
+          "img": "/values/support.png"
+        }
+      ]
+    },
+    "journey": {
+      "title": "Yolculu\u011fumuz",
+      "items": [
+        {
+          "title": "WhatsApp Cloud kurulumu Ar-Ge",
+          "body": "G\u00fcvenli h\u0131z s\u0131n\u0131rlama ve yeniden deneme ile toplu kampanyalar\u0131 denedik."
+        },
+        {
+          "title": "BSP Panel Alpha",
+          "body": "CSV i\u00e7e aktar\u0131m, \u015fablonlar, medya ve \u00e7ift y\u00f6nl\u00fc konu\u015fmalar yay\u0131na al\u0131nd\u0131."
+        },
+        {
+          "title": "\u00c7ok kirac\u0131l\u0131 yap\u0131 ve analitik",
+          "body": "Etiketler, filtreler, teslim/okunma grafikleri, role dayal\u0131 eri\u015fim."
+        }
+      ]
+    },
+    "badges": [
+      "Resm\u00ee Meta WhatsApp Kurulumu",
+      "GDPR Haz\u0131r",
+      "KVKK Uyumlu",
+      "Veri Minimizasyonu"
+    ],
+    "cta": {
+      "title": "Meta uyumlu WhatsApp kampanyalar\u0131 y\u00fcr\u00fctmek ister misiniz?",
+      "body": "Sonraki ad\u0131mlar\u0131m\u0131zda Fiyatland\u0131rma ve \u0130leti\u015fim sayfalar\u0131n\u0131, ard\u0131ndan Kay\u0131t/Giri\u015f ad\u0131mlar\u0131n\u0131 ekleyece\u011fiz.",
+      "button": "Hemen Ba\u015fla"
+    }
+  }
+}
